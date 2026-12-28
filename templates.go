@@ -11,6 +11,7 @@ import (
 var ExampleArticleTemplate = template.Must(template.New("article").Parse(`<!DOCTYPE html>
 <html>
   <head>
+    <meta charset="utf-8">
     <title>{{ .Title }}</title>
   </head>
   <body>
