@@ -70,7 +70,7 @@ func ChromaCode(article *Article) error {
 }
 
 func chromaCodeToHTML(w io.Writer, code syntax.CodeBlock) error {
-	return quick.Highlight(w, code.Block.String(), code.Lang, "pre", "monokai")
+	return quick.Highlight(w, formatCode(code.Lang, code.Block.String()), code.Lang, "pre", "monokai")
 }
 
 // ChromaCode must have the Transformer function signature
